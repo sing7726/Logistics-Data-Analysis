@@ -40,7 +40,7 @@ Warehouse zone analysis based on picking time, layout efficiency, KPI score, and
 Top items that require reorder attention based on stock level, reorder point, stockout risk, and days of inventory left.
 
 ### 6. Dashboard_v2
-Final dashboard summarizing important logistics KPIs and business insights.
+Final dashboard summarizing important logistics KPIs and business insights. ![Warehouse Logistics Dashboard](warehouse_logistics_dashboard.png)
 
 ## Tools Used
 
